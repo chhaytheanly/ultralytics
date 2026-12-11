@@ -1,7 +1,7 @@
 # Ultralytics YOLO 🚀
 # YOLO11-GED (Ghost + EMA + DySample)
 
-nc: 5
+nc: 80
 
 scale: m
 
